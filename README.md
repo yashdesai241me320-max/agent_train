@@ -6,7 +6,7 @@ memory. Built for Factor of Safety, unit conversion, material lookup, and beam
 deflection — the kind of arithmetic LLMs are notoriously unreliable at doing
 in their heads.
 
-**Live demo:** [add your Streamlit Cloud link here after deploying]
+**Live demo:** https://agenttrain-bqczrdvnpddhhrbhkehskg.streamlit.app/
 
 ## Why this exists
 
